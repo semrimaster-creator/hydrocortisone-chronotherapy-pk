@@ -1,0 +1,6 @@
+regimen,rmse_nmol_per_L,tir_pct,tar_pct,tbr_pct,auc_nmol_h_per_L,delivered_mg
+Standard tablets 07/13/19,120.83,40.278,32.014,27.708,3502.287,20.0
+Circadian tablets (optimised),90.032,54.722,22.361,22.917,3503.221,20.0
+Continuous infusion,115.256,16.528,53.056,30.417,3500.964,20.0
+Circadian infusion,64.9,52.014,28.542,19.444,3502.596,20.0
+Model-derived infusion (inverse),0.0,100.0,0.0,0.0,3502.757,20.0
